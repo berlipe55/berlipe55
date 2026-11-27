@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/boas-vindas.gif" width="100%" alt="Animação de boas-vindas">
+<img src="Berlipe/assets/boas-vindas.gif" width="100%" alt="Animação de boas-vindas">
 
 # ✦ Olá, eu sou Berlipe!
 
