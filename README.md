@@ -19,8 +19,6 @@ Gosto de tecnologia, programação, personalização e de transformar ideias em 
 
 <div align="center">
 
-<img src="Berlipe/assets/foto.jpg" width="75%" alt="Paisagem ao pôr do sol">
-
 </div>
 
 ## Alguns Interesses
