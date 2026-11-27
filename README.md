@@ -20,7 +20,7 @@ Gosto de tecnologia, programação, personalização e de transformar ideias em 
 
 <div align="center">
 
-<img src="assets/foto.jpg" width="78%" alt="Paisagem ao pôr do sol">
+<img src="Berlipe/assets/foto.jpg" width="78%" alt="Paisagem ao pôr do sol">
 
 </div>
 
@@ -43,6 +43,6 @@ Confira os repositórios fixados no perfil para ver o que estou construindo.
 
 **Obrigado pela visita!** ✦
 
-<img src="assets/final.gif" width="100%" alt="Animação final">
+<img src="Berlipe/assets/final.gif" width="100%" alt="Animação final">
 
 </div>
